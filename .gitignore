@@ -1,0 +1,12 @@
+.env
+**/.env
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+Ensimmaisen_paivan_projekti_loppuversio/elokuvaDB.db
+Ensimmaisen_paivan_projekti_loppuversio/mun_elokuvat.csv
+Kolmannen_paivan_projekti_loppuversio/output/
+Kolmannen_paivan_projekti_loppuversio/.local/
