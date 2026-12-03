@@ -58,7 +58,7 @@ Käytämme projekteissa modernia **uv**-työkalua Python-pakettien ja virtuaaliy
 1. Avaa **PowerShell** (etsi Käynnistä-valikosta *PowerShell*).
 2. Liitä ja suorita seuraava komento:
    ```powershell
-   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh | iex"
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
    ```
 3. **Tärkeää:** Sulje PowerShell ja avaa se uudelleen, jotta asennus astuu voimaan.
 
